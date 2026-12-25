@@ -1,0 +1,48 @@
+#include<iostream>
+using namespace std;
+
+struct Auto
+{
+	string hersteller;
+	string model;
+	int baujahr;
+	double preis;
+};
+
+int main()
+{
+	Auto auto1;
+	Auto auto2;
+
+	cout << "Auto 1" << endl;
+	cout << "Hersteller: ";
+	cin >> auto1.hersteller;
+	cout << "Model: ";
+	cin >> auto1.model;
+	cout << "Baujahr: ";
+	cin >> auto1.baujahr;
+	cout << "Preis: ";
+	cin >> auto1.preis;
+
+	cout << "Auto 2" << endl;
+	cout << "Hersteller: ";
+	cin >> auto2.hersteller;
+	cout << "Model: ";
+	cin >> auto2.model;
+	cout << "Baujahr: ";
+	cin >> auto2.baujahr;
+	cout << "Preis: ";
+	cin >> auto2.preis;
+
+	cout << "Auto 1" << endl;
+	cout << "Hersteller: " << auto1.hersteller<<endl;
+	cout << "Model: " << auto1.model << endl;
+	cout << "Baujahr: " << auto1.baujahr << endl;
+	cout << "Preis: " << auto1.preis << endl;
+
+	cout << "Auto 2" << endl;
+	cout << "Hersteller: " << auto2.hersteller << endl;
+	cout << "Model: " << auto2.model << endl;
+	cout << "Baujahr: " << auto2.baujahr << endl;
+	cout << "Preis: " << auto2.preis << endl;
+}
