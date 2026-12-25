@@ -1,0 +1,40 @@
+#include<iostream>
+using namespace std;
+
+struct Student
+{
+	string name;
+	int alter;
+	double note;
+};
+
+int main()
+{
+	int size;
+	cout << "Wie viele Studenten?: ";
+	cin >> size;
+
+	Student* student = NULL;
+	student = new Student[size];
+
+	for (int i = 0;i < size;i++)
+	{
+		cout << "Student " << i + 1 << endl;
+		cout << "Name: ";
+		cin >> student[i].name;
+		cout << "Alter: ";
+		cin >> student[i].alter;
+		cout << "Note: ";
+		cin >> student[i].note;
+	}
+
+	for (int i = 0;i < size;i++)
+	{
+		cout << "Student " << i + 1 << endl;
+		cout << "Name: " << student[i].name<<endl;
+		cout << "Alter: " << student[i].alter<<endl;
+		cout << "Note: " << student[i].note<<endl;
+	}
+
+	delete[] student;
+}
