@@ -1,0 +1,35 @@
+#include<iostream>
+using namespace std;
+
+#define NUM 2
+
+struct Student
+{
+	string name;
+	int alter;
+	double note;
+};
+
+int main()
+{
+	Student student[NUM];
+
+	for (int i = 0;i < NUM;i++)
+	{
+		cout << "Student " << i + 1 << endl;
+		cout << "Name: ";
+		cin >> student[i].name;
+		cout << "Alter: ";
+		cin >> student[i].alter;
+		cout << "Note: ";
+		cin >> student[i].note;
+	}
+
+	for (int i = 0;i < NUM;i++)
+	{
+		cout << "Student " << i + 1 << endl;
+		cout << "Name: " << student[i].name<<endl;
+		cout << "Alter: " << student[i].alter<<endl;
+		cout << "Note: " << student[i].note<<endl;
+	}
+}
