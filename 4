@@ -1,0 +1,59 @@
+#include<iostream>
+using namespace std;
+
+struct Student
+{
+	string name;
+	int alter;
+	double note;
+};
+
+string bestennote(struct Student student[], int size)
+{
+	double max = student[0].note;
+	string name = student[0].name;
+
+	for (int i = 0;i < size;i++)
+	{
+		if (student[i].note < max)
+		{
+			max = student[i].note;
+			name = student[i].name;
+		}
+	}
+	return name;
+}
+
+int main()
+{
+	int size;
+	cout << "Wie viele Studenten?: ";
+	cin >> size;
+
+	Student* student = NULL;
+	student = new Student[size];
+
+	for (int i = 0;i < size;i++)
+	{
+		cout << "Student " << i + 1 << endl;
+		cout << "Name: ";
+		cin >> student[i].name;
+		cout << "Alter: ";
+		cin >> student[i].alter;
+		cout << "Note: ";
+		cin >> student[i].note;
+	}
+
+	for (int i = 0;i < size;i++)
+	{
+		cout << "Student " << i + 1 << endl;
+		cout << "Name: " << student[i].name<<endl;
+		cout << "Alter: " << student[i].alter<<endl;
+		cout << "Note: " << student[i].note<<endl;
+	}
+
+	string result = bestennote(student, size);
+	cout << "Student mit hochsten Note: " << result << endl;
+
+	delete[] student;
+}
