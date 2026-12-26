@@ -1,0 +1,53 @@
+#include<iostream>
+using namespace std;
+
+struct Student
+{
+	string name;
+	int nummer;
+	double note;
+};
+
+int main()
+{
+	int size;
+	cout << "Wie viele Studenten?: ";
+	cin >> size;
+
+	Student* student = NULL;
+	student = new Student[size];
+
+	for (int i = 0;i < size;i++)
+	{
+		cout << "Student " << i + 1 << endl;
+		cout << "Matrikelnummer: ";
+		cin >> student[i].nummer;
+		cout << "Name: ";
+		cin >> student[i].name;
+		cout << "Note: ";
+		cin >> student[i].note;
+	}
+
+	int suchenummer;
+	cout << "Welche Matrikelnummer suchen Sie?: ";
+	cin >> suchenummer;
+
+	for (int i = 0;i < size;i++)
+	{
+		if (suchenummer == student[i].nummer)
+		{
+			cout << "Student gefunden!" << endl;
+			cout << student[i].name << endl;
+			cout << student[i].note << endl;
+
+		}
+
+		else
+		{
+			cout << "Student nicht gefunden!" << endl;
+			break;
+		}
+	}
+
+	delete[] student;
+}
